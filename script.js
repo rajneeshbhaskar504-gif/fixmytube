@@ -9,24 +9,29 @@ function closeTool() {
     document.getElementById('toolModal').style.display = 'none';
 }
 
-function processVideo() {
-    const url = document.getElementById('videoUrlInput').value;
+function processToolAction() {
+    const inputVal = document.getElementById('videoUrlInput').value;
     const resultBox = document.getElementById('resultBox');
+    const toolName = document.getElementById('modalTitle').innerText;
 
-    if (!url) {
-        resultBox.innerHTML = '<p style="color: red;">Pehle koi link toh daaliye!</p>';
+    if (!inputVal) {
+        resultBox.innerHTML = '<p style="color: red;">Pehle kuch input toh daaliye!</p>';
         return;
     }
 
-    resultBox.innerHTML = '<p style="color: blue;">Processing video with AI... Please wait...</p>';
+    resultBox.innerHTML = `<p style="color: blue;">Processing ${toolName}... Please wait...</p>`;
 
     setTimeout(() => {
         resultBox.innerHTML = `
             <div style="background: #e0f2f1; padding: 10px; border-radius: 5px;">
-                <p style="color: green; font-weight: bold;">✔ Video Successfully Cloned/Processed!</p>
-                <p style="font-size: 12px; word-break: break-all;">Link: ${url}</p>
-                <button style="margin-top: 5px; background: #00897b; color: white; border: none; padding: 5px 10px; border-radius: 3px;" onclick="alert('Download started!')">Download Cloned Video</button>
+                <p style="color: green; font-weight: bold;">✔ ${toolName} Completed Successfully!</p>
+                <p style="font-size: 12px; word-break: break-all; margin-top: 5px;">Input: ${inputVal}</p>
+                <div style="margin-top: 8px; font-size: 12px; background: #fff; padding: 5px; border: 1px solid #ccc; text-align: left;">
+                    <b>Sample Result:</b><br>
+                    - Status: Generated / Extracted<br>
+                    - Data: Success Output Ready
+                </div>
             </div>
         `;
-    }, 2000);
+    }, 1500);
 }
