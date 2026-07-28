@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    padding-bottom: 70px;
+}
+
+/* Header Styling */
+.header {
+    background-color: #ff2d2d;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.menu-icon {
+    font-size: 20px;
+}
+
+.header-title {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.logo {
+    background: white;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.logo .fix { color: #000; }
+.logo .my { color: #ff2d2d; }
+.logo .tube { background: #ff2d2d; color: white; padding: 1px 3px; border-radius: 2px; }
+
+/* Main Container */
+.container {
+    padding: 15px;
+}
+
+/* Section Banners */
+.tool-section {
+    margin-bottom: 20px;
+}
+
+.section-banner {
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Gradients */
+.red-gradient { background: linear-gradient(135deg, #d32f2f, #b71c1c); }
+.green-gradient { background: linear-gradient(135deg, #00897b, #004d40); }
+.blue-gradient { background: linear-gradient(135deg, #0288d1, #01579b); }
+.orange-gradient-bg { background: linear-gradient(135deg, #f57c00, #e65100); }
+.dark-teal-gradient { background: linear-gradient(135deg, #00acc1, #006064); }
+
+/* Tools Grid */
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+/* Tool Cards */
+.tool-card {
+    background: linear-gradient(135deg, #e0f7fa, #b2ebf2);
+    padding: 20px 10px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 110px;
+    border: 1px solid rgba(255,255,255,0.6);
+}
+
+.tool-card i {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.tool-card p {
+    font-size: 13px;
+    font-weight: bold;
+    color: #222;
+    line-height: 1.2;
+}
+
+/* Bottom Navigation Bar */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #1a1a2e;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+    border-top: 1px solid #333;
+    z-index: 1000;
+}
+
+.nav-item {
+    color: #aaa;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 11px;
+}
+
+.nav-item i {
+    font-size: 18px;
+    margin-bottom: 3px;
+}
+
+.nav-item.active, .nav-item:hover {
+    color: #ffffff;
+}
