@@ -79,9 +79,8 @@ body {
     gap: 12px;
 }
 
-/* Tool Cards */
+/* Tool Cards - Proper Colors Restored */
 .tool-card {
-    background: linear-gradient(135deg, #e0f7fa, #b2ebf2);
     padding: 20px 10px;
     border-radius: 12px;
     text-align: center;
@@ -92,7 +91,14 @@ body {
     justify-content: center;
     min-height: 110px;
     border: 1px solid rgba(255,255,255,0.6);
+    cursor: pointer;
 }
+
+.orange-card { background: linear-gradient(135deg, #ffe0b2, #ffcc80); }
+.teal-card { background: linear-gradient(135deg, #b2dfdb, #80cbc4); }
+.light-blue-card { background: linear-gradient(135deg, #b3e5fc, #81d4fa); }
+.soft-orange-card { background: linear-gradient(135deg, #ffe0b2, #ffb74d); }
+.cyan-card { background: linear-gradient(135deg, #e0f7fa, #b2ebf2); }
 
 .tool-card i {
     font-size: 24px;
@@ -107,37 +113,6 @@ body {
     line-height: 1.2;
 }
 
-/* Bottom Navigation Bar */
-.bottom-nav {
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    background-color: #1a1a2e;
-    display: flex;
-    justify-content: space-around;
-    padding: 10px 0;
-    border-top: 1px solid #333;
-    z-index: 1000;
-}
-
-.nav-item {
-    color: #aaa;
-    text-decoration: none;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    font-size: 11px;
-}
-
-.nav-item i {
-    font-size: 18px;
-    margin-bottom: 3px;
-}
-
-.nav-item.active, .nav-item:hover {
-    color: #ffffff;
-}
 /* Modal Popup Styling */
 .modal {
     display: none;
@@ -188,3 +163,36 @@ body {
     cursor: pointer;
     width: 100%;
 }
+
+/* Bottom Navigation Bar */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #1a1a2e;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+    border-top: 1px solid #333;
+    z-index: 1000;
+}
+
+.nav-item {
+    color: #aaa;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 11px;
+}
+
+.nav-item i {
+    font-size: 18px;
+    margin-bottom: 3px;
+}
+
+.nav-item.active, .nav-item:hover {
+    color: #ffffff;
+}
+
