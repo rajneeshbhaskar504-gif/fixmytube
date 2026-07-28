@@ -9,6 +9,7 @@
 </head>
 <body>
 
+    <!-- Top Header -->
     <header class="header">
         <div class="menu-icon"><i class="fa-solid fa-bars"></i></div>
         <div class="header-title">Home</div>
@@ -17,12 +18,13 @@
         </div>
     </header>
 
+    <!-- Main Content Container -->
     <main class="container">
+
         <!-- AI Tools Section -->
         <section class="tool-section">
             <div class="section-banner red-gradient">AI Tools</div>
             <div class="tools-grid">
-                <!-- Ye raha cloner tool jis par click karne par tool open hoga -->
                 <div class="tool-card orange-card" onclick="openTool('AI Social Media Video Cloner')">
                     <i class="fa-solid fa-video"></i>
                     <p>AI Social Media Video Cloner</p>
@@ -41,6 +43,107 @@
                 </div>
             </div>
         </section>
+
+        <!-- Generator Tools Section -->
+        <section class="tool-section">
+            <div class="section-banner green-gradient">Generator Tools</div>
+            <div class="tools-grid">
+                <div class="tool-card teal-card" onclick="openTool('Youtube Meta Data Generator')">
+                    <i class="fa-brands fa-youtube"></i>
+                    <p>Youtube Meta Data Generator</p>
+                </div>
+                <div class="tool-card teal-card" onclick="openTool('Youtube Hashtag Generator')">
+                    <i class="fa-solid fa-hashtag"></i>
+                    <p>Youtube Hashtag Generator</p>
+                </div>
+                <div class="tool-card teal-card" onclick="openTool('Youtube Tag Generator')">
+                    <i class="fa-solid fa-tag"></i>
+                    <p>Youtube Tag Generator</p>
+                </div>
+                <div class="tool-card teal-card" onclick="openTool('Youtube Embed Code Generator')">
+                    <i class="fa-solid fa-code"></i>
+                    <p>Youtube Embed Code Generator</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- YouTube SEO Tools Section -->
+        <section class="tool-section">
+            <div class="section-banner blue-gradient">Youtube SEO Tools</div>
+            <div class="tools-grid">
+                <div class="tool-card light-blue-card" onclick="openTool('Youtube Video Statistics')">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <p>Youtube Video Statistics</p>
+                </div>
+                <div class="tool-card light-blue-card" onclick="openTool('Youtube Channel Statistics')">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <p>Youtube Channel Statistics</p>
+                </div>
+                <div class="tool-card light-blue-card" onclick="openTool('YouTube Channel Monetization Checker')">
+                    <i class="fa-solid fa-computer"></i>
+                    <p>YouTube Channel Monetization Checker</p>
+                </div>
+                <div class="tool-card light-blue-card" onclick="openTool('AI Thumbnails Cloner')">
+                    <i class="fa-solid fa-image"></i>
+                    <p>AI Thumbnails Cloner</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Extractor Tools Section -->
+        <section class="tool-section">
+            <div class="section-banner orange-gradient-bg">Extractor Tools</div>
+            <div class="tools-grid">
+                <div class="tool-card soft-orange-card" onclick="openTool('Youtube Channel ID Finder')">
+                    <i class="fa-solid fa-compass"></i>
+                    <p>Youtube Channel ID Finder</p>
+                </div>
+                <div class="tool-card soft-orange-card" onclick="openTool('Youtube Tag Extractor')">
+                    <i class="fa-solid fa-tags"></i>
+                    <p>Youtube Tag Extractor</p>
+                </div>
+                <div class="tool-card soft-orange-card" onclick="openTool('YouTube Title Extractor')">
+                    <i class="fa-solid fa-font"></i>
+                    <p>YouTube Title Extractor</p>
+                </div>
+                <div class="tool-card soft-orange-card" onclick="openTool('YouTube Description Extractor')">
+                    <i class="fa-solid fa-file-lines"></i>
+                    <p>YouTube Description Extractor</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Other Tools Section -->
+        <section class="tool-section">
+            <div class="section-banner dark-teal-gradient">Other Tools</div>
+            <div class="tools-grid">
+                <div class="tool-card cyan-card" onclick="openTool('Youtube Timestamp Link Generator')">
+                    <i class="fa-solid fa-link"></i>
+                    <p>Youtube Timestamp Link Generator</p>
+                </div>
+                <div class="tool-card cyan-card" onclick="openTool('Youtube Video Count Checker')">
+                    <i class="fa-solid fa-square-poll-vertical"></i>
+                    <p>Youtube Video Count Checker</p>
+                </div>
+                <div class="tool-card cyan-card" onclick="openTool('YouTube Channel Age Checker')">
+                    <i class="fa-solid fa-mountain"></i>
+                    <p>YouTube Channel Age Checker</p>
+                </div>
+                <div class="tool-card cyan-card" onclick="openTool('YouTube Comment Picker')">
+                    <i class="fa-solid fa-comments"></i>
+                    <p>YouTube Comment Picker</p>
+                </div>
+                <div class="tool-card cyan-card" onclick="openTool('YouTube Money Calculator')">
+                    <i class="fa-solid fa-money-bill-wave"></i>
+                    <p>YouTube Money Calculator</p>
+                </div>
+                <div class="tool-card cyan-card" onclick="openTool('Case Convertor')">
+                    <i class="fa-solid fa-text-slash"></i>
+                    <p>Case Convertor</p>
+                </div>
+            </div>
+        </section>
+
     </main>
 
     <!-- Tool Popup Modal -->
@@ -48,19 +151,30 @@
         <div class="modal-content">
             <span class="close-btn" onclick="closeTool()">&times;</span>
             <h2 id="modalTitle">Tool Name</h2>
-            <p>Enter video link below to process:</p>
-            <input type="text" id="videoUrlInput" placeholder="Paste Video URL here (e.g., YouTube link)...">
-            <button onclick="processVideo()">Process / Clone</button>
+            <p>Enter details below to process:</p>
+            <input type="text" id="videoUrlInput" placeholder="Paste link or text here...">
+            <button onclick="processToolAction()">Process / Run</button>
             <div id="resultBox" style="margin-top: 15px;"></div>
         </div>
     </div>
 
+    <!-- Bottom Navigation Bar -->
     <nav class="bottom-nav">
-        <a href="#" class="nav-item active"><i class="fa-solid fa-house"></i><span>Home</span></a>
-        <a href="#" class="nav-item"><i class="fa-solid fa-briefcase"></i><span>Services</span></a>
-        <a href="#" class="nav-item"><i class="fa-solid fa-right-to-bracket"></i><span>Login</span></a>
+        <a href="#" class="nav-item active">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+        <a href="#" class="nav-item">
+            <i class="fa-solid fa-briefcase"></i>
+            <span>Services</span>
+        </a>
+        <a href="#" class="nav-item">
+            <i class="fa-solid fa-right-to-bracket"></i>
+            <span>Login</span>
+        </a>
     </nav>
 
     <script src="script.js"></script>
 </body>
 </html>
+
